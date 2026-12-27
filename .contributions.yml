@@ -1,5 +1,0 @@
-username: antoyavin
-exclude:
-  repos: []   # ex. owner/repo à masquer
-output:
-  heading: "## My open source contributions"
